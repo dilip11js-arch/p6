@@ -1,1 +1,1 @@
-initial payload stucture
+initial payload structure
