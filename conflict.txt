@@ -1,1 +1,1 @@
-line modified in feature branch
+line modified independently in master branch
